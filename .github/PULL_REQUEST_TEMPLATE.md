@@ -1,0 +1,24 @@
+## What does this pull request add?
+
+<!-- One or two sentences. -->
+
+## Topic folder
+
+<!-- e.g. 06-rag -->
+
+## Type
+
+- [ ] Architecture card
+- [ ] Example / experiment / explainer
+- [ ] Technology benchmark update
+- [ ] Fix (typo, broken link, correction)
+- [ ] Repository improvement
+
+## Checklist
+
+- [ ] Written in my own words; sources are linked
+- [ ] No graded course answers and no copied course materials
+- [ ] Synthetic or fictional data only (including screenshots)
+- [ ] No API keys, passwords or tokens
+- [ ] Files are in the right folder and follow the templates
+- [ ] I added myself to CONTRIBUTORS.md (first contribution only)

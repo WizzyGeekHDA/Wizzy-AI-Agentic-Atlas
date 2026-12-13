@@ -1,0 +1,37 @@
+name: New architecture card
+description: Claim or propose an architecture card for the atlas
+title: "[Card] "
+labels: ["architecture-card"]
+body:
+  - type: input
+    id: pattern
+    attributes:
+      label: Pattern name
+      placeholder: e.g. Contextual retrieval
+    validations:
+      required: true
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Topic folder
+      options:
+        - 01-ai-fundamentals
+        - 02-machine-learning
+        - 03-deep-learning
+        - 04-generative-ai-and-transformers
+        - 05-prompt-and-context-engineering
+        - 06-rag
+        - 07-ai-agents-and-mcp
+        - 08-guardrails-and-human-oversight
+        - 09-ai-powered-apps
+        - 10-multi-agent-systems
+        - 11-llmops-and-production
+        - 12-ai-business-cases
+    validations:
+      required: true
+  - type: checkboxes
+    id: claim
+    attributes:
+      label: Claim
+      options:
+        - label: I will write this card
