@@ -64,5 +64,5 @@ Prefer [Mermaid](https://mermaid.js.org/) diagrams written directly in Markdown:
 ## Picking something to work on
 
 - Look at the **Contribution ideas** section of each topic README.
-- Browse issues labelled [`good first issue`](../../issues?q=is%3Aopen+label%3A%22good+first+issue%22).
+- Browse issues labelled [`good first issue`](https://github.com/WizzyGeekHDA/Wizzy-AI-Agentic-Atlas/issues?q=is%3Aopen+label%3A%22good+first+issue%22).
 - Comment on an issue to claim it, so two people don't do the same work.
