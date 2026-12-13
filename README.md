@@ -1,4 +1,4 @@
-# AI & Agentic Architectures — Open Cohort Atlas
+# Wizzy AI & Agentic Atlas
 
 An open, community-built map of the main topics of AI and agentic systems, created by participants of the **MIT xPRO AI Products & Agentic Solutions** program (Dec 2026 – Feb 2027 cohort) and open to anyone who wants to learn.
 

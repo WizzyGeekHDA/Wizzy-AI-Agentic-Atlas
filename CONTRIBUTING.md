@@ -23,8 +23,8 @@ Thank you for helping build the atlas. Every contribution counts, from fixing a 
 ### Option B: with git
 
 ```bash
-git clone https://github.com/<owner>/<repo>.git
-cd <repo>
+git clone https://github.com/WizzyGeekHDA/Wizzy-AI-Agentic-Atlas.git
+cd Wizzy-AI-Agentic-Atlas
 git checkout -b add-rag-card
 # add your files
 git add .
