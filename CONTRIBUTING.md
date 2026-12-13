@@ -80,7 +80,6 @@ NNNN-short-description
 
 **⚠️ Enforcement:** Pull requests that do not follow the naming rules will be closed and not merged, with no exception, including for maintainers and admins. The rule is the rule.
 
-
 ## Where to put things
 
 | You are adding… | Put it in | Start from |
