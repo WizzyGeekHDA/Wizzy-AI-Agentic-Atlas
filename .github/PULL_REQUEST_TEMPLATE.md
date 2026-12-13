@@ -12,6 +12,7 @@
 - [ ] Example / experiment / explainer
 - [ ] Technology benchmark update
 - [ ] Agentic toolbox entry (limitations included)
+- [ ] AI model entry (official sources linked, unknowns marked)
 - [ ] Security register (public CVE/GHSA only, official advisory linked)
 - [ ] Fix (typo, broken link, correction)
 - [ ] Repository improvement
