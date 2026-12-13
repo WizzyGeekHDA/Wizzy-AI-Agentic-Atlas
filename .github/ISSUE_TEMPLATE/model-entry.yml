@@ -1,0 +1,59 @@
+name: New or updated AI model
+description: Report a new model release, or a change in price, ID or details, for the AI models benchmark
+title: "[Model] "
+labels: ["models"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Fill in what you know. Leave a field empty if you don't know it: someone else can complete it.
+        Please link official sources only (provider docs, pricing page, model card or release post).
+  - type: input
+    id: provider
+    attributes:
+      label: Provider (editor)
+      placeholder: e.g. Anthropic, OpenAI, Google, Mistral AI, Qwen, DeepSeek
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Model name
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type
+      options:
+        - Proprietary (paid API)
+        - Open-weight (downloadable)
+    validations:
+      required: true
+  - type: input
+    id: id
+    attributes:
+      label: API model ID or Hugging Face repository
+      placeholder: e.g. claude-opus-5-5 or openai/gpt-oss-20b
+  - type: input
+    id: date
+    attributes:
+      label: Release date
+      placeholder: YYYY-MM-DD
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Parameters (total / active), context window, max output, price per 1M tokens, license, download size, hardware needed, Ollama tag
+  - type: input
+    id: source
+    attributes:
+      label: Official source link
+    validations:
+      required: true
+  - type: checkboxes
+    id: willwrite
+    attributes:
+      label: Contribution
+      options:
+        - label: I will open the pull request myself
