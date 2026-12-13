@@ -9,8 +9,35 @@ Thank you for helping build the atlas. Every contribution counts, from fixing a 
 3. **Synthetic data only.** No confidential, client or personal data, including in screenshots.
 4. **No secrets.** Never commit API keys, passwords or tokens. Use `.env` files (ignored by git) and provide a `.env.example`.
 5. **Be kind.** Follow the [Code of Conduct](CODE_OF_CONDUCT.md). Review others the way you'd like to be reviewed.
+6. **Validated rules** All contribution rules validated and merged into this file apply to every contribution, whatever the topic. **`CONTRIBUTING.md`** is the only place where contribution rules are defined.
 
-## How to contribute (no coding required)
+## Intellectual property and contributor responsibility
+
+By opening a pull request, you confirm that you have the right to share everything it contains.
+
+- Do **not** add proprietary or restricted material: MIT course content (slides, videos, assignments, graded answers), paid training content, copyrighted books or articles, or anyone's private data.
+- Write content in your own words, and cite and link original sources instead of copying them.
+- **You are solely responsible** for the content you contribute. The maintainers review contributions in good faith but cannot verify the origin of every line.
+
+### Reporting and removal
+
+If you believe content in this repository infringes someone's rights, open an issue with the `content-removal` label (or contact the maintainer privately), indicating the file and the problem. The administrator will review the report and remove the highlighted content as quickly as possible, without needing the contributor's agreement.
+
+## How to contribute (not only coding required)
+
+You don't need to write code to make a valuable contribution. If you learned, noticed or tested something useful, the community wants to know. Every kind of contribution counts:
+
+- **Code and demos:** notebooks, small apps, agents, examples for any topic folder.
+- **Processes and golden rules:** best practices, checklists, workflows or lessons learned that help others work better and safer.
+- **Security:** document a newly published CVE (affected languages or libraries, fixed versions, patching steps) in the [Security & Vulnerabilities](00-technology-benchmark/00-security-and-vulnerabilities.md) register.
+- **Technology benchmark:** add or update anything in [00-technology-benchmark](00-technology-benchmark/), such as:
+  - a new skill, coding agent, MCP server or plugin in the [Agentic toolbox](00-technology-benchmark/06-agentic-toolbox/);
+  - a new AI or agentic practice that people are starting to adopt;
+  - a new feature or model released by an AI provider, proprietary or open source.
+- **Documentation:** fix typos, clarify explanations, add diagrams, translate content.
+- **Reviews and feedback:** comment on open pull requests, report errors or outdated information through an issue.
+
+Whatever the topic, the same rules apply: follow the branch naming rule, use the matching template, write in your own words and cite your sources.
 
 ### Option A: from your browser
 
@@ -50,6 +77,9 @@ NNNN-short-description
 - **Why:** GitHub's branch list sorts names alphabetically, so numbered branches line up from oldest to newest, the same way the topic folders do.
 - **Exceptions:** bots such as Dependabot keep their own branch names (`dependabot/...`), and `main` stays as it is.
 - **After merging**, delete the branch with the button on the pull request page to keep the list short.
+
+**⚠️ Enforcement:** Pull requests that do not follow the naming rules will be closed and not merged, with no exception, including for maintainers and admins. The rule is the rule.
+
 
 ## Where to put things
 
