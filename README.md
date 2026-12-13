@@ -4,7 +4,7 @@ An open, community-built map of the main topics of AI and agentic systems, creat
 
 Each folder covers one topic. Folders are numbered: **the higher the number, the more advanced the topic.** Start at `01` if you are new to AI, or jump to the topic of the week.
 
-> This is an unofficial, student-run project. It is not affiliated with or endorsed by MIT or MIT xPRO, and it does not contain course materials or graded work. See [Academic integrity](#academic-integrity).
+> **Disclaimer:** this is an unofficial, student-run project. It is not affiliated with, sponsored by or endorsed by MIT, MIT xPRO or Emeritus, and it does not contain course materials or graded work. Read the [disclosures](#disclosures) before using or contributing to it.
 
 ## Learning path
 
@@ -40,11 +40,41 @@ You do **not** need to code. Useful contributions include:
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md) to get started. First time on GitHub? The guide explains how to contribute directly from the browser.
 
-## Academic integrity
+## Disclosures
+
+### Unofficial project
+
+This repository is an independent initiative of program participants. It is **not** affiliated with, sponsored by or endorsed by MIT, MIT xPRO, Emeritus or any company or product mentioned in it. Names and trademarks belong to their owners and are used only to identify them.
+
+### Academic integrity
 
 - Do **not** publish graded checkpoint or capstone answers, quiz answers, or anything that would let someone copy graded work.
-- Do **not** copy course videos, slides, notebooks or text. Link to public sources and write in your own words.
+- Do **not** copy course videos, slides, notebooks, assignments or text. Link to public sources and write in your own words.
 - Use **synthetic or fictional data only**. No confidential company data and no personal data.
+
+### No proprietary or paid material
+
+Do not add proprietary or restricted content: course materials, paid training content, copyrighted books or articles, private code, or anyone's private data. Content that breaks this rule is removed.
+
+### Contributor responsibility
+
+By opening a pull request, each contributor confirms they have the right to share what it contains and remains **solely responsible** for the content they contribute. Maintainers review contributions in good faith but cannot verify the origin of every line. Opinions expressed belong to their authors.
+
+### Accuracy and "as is"
+
+Content is shared for learning, **as is, without warranty** of any kind (see the [MIT License](LICENSE)). AI tools, models, prices and vulnerabilities change quickly: every benchmark page shows a "last reviewed" date, but always check the official source before relying on it, and especially before using anything in production.
+
+### Security
+
+Never post secrets, exploit code or details about a real vulnerable system. Report security problems privately as described in [SECURITY.md](SECURITY.md). The [security register](00-technology-benchmark/00-security-and-vulnerabilities.md) lists only vulnerabilities that are already public.
+
+### Reporting and removal
+
+If you believe content here infringes your rights or breaks these rules, open an issue with the `content-removal` label (or contact the maintainer privately), naming the file and the problem. The administrator reviews each report and removes the content as quickly as possible, without needing the contributor's agreement. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+### Contribution rules are enforced
+
+All rules in [CONTRIBUTING.md](CONTRIBUTING.md), the only place where contribution rules are defined, apply to every contribution, including the branch naming rule. Pull requests that don't follow them are closed without merging, with no exception for maintainers or administrators. Everyone must also follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## Repository structure
 
