@@ -34,6 +34,7 @@ You do **not** need to code. Useful contributions include:
 - **No-code experiments**: what you tried in ChatGPT, Claude, Cursor, n8n or OpenClaw, with screenshots and lessons learned
 - **Code examples**: small, runnable, well-commented examples in any language
 - **Security register entries**: public vulnerabilities in AI stacks, with fixed versions and patching steps ([page](00-technology-benchmark/00-security-and-vulnerabilities.md))
+- **Toolbox entries**: coding agents, skills, MCP servers and other ready-to-use elements for agentic coding ([catalog](00-technology-benchmark/06-agentic-toolbox/))
 - **Benchmark updates**: new technologies, corrected ratings, fresher sources in `00-technology-benchmark`
 - **Reviews**: reading and commenting on other people's pull requests
 

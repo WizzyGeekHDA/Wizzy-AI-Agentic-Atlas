@@ -45,6 +45,7 @@ flowchart TB
 | [03-communication-protocols.md](03-communication-protocols.md) | Protocols to communicate with users, systems and agents: REST, GraphQL, gRPC, WebSockets, SSE, webhooks, queues, MCP, A2A, AG-UI |
 | [04-ai-platform-building-blocks.md](04-ai-platform-building-blocks.md) | The AI-specific components: model APIs, model serving, vector stores, agent frameworks, observability |
 | [05-choosing-a-stack.md](05-choosing-a-stack.md) | Ready-made stack recommendations for common project types |
+| [06-agentic-toolbox/](06-agentic-toolbox/) | Community catalog of ready-to-use agentic coding elements: coding agents, Agent Skills, MCP servers, plugins, rules files, frameworks, evals and security tools |
 
 ## How to read the ratings
 

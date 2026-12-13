@@ -1,0 +1,47 @@
+name: Toolbox suggestion
+description: Suggest a tool, skill, MCP server, plugin or rules file for the agentic toolbox
+title: "[Toolbox] "
+labels: ["toolbox"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      options:
+        - Coding agents
+        - Agent Skills
+        - MCP servers
+        - Plugins and extensions
+        - Rules and context files
+        - Agent frameworks and SDKs
+        - Evals, observability and security
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Official link
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What it does and its benefits
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: Limitations you know of (cost, security, lock-in…)
+  - type: checkboxes
+    id: willwrite
+    attributes:
+      label: Contribution
+      options:
+        - label: I will write the entry myself

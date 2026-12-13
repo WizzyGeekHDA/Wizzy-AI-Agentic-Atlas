@@ -11,6 +11,7 @@
 - [ ] Architecture card
 - [ ] Example / experiment / explainer
 - [ ] Technology benchmark update
+- [ ] Agentic toolbox entry (limitations included)
 - [ ] Security register (public CVE/GHSA only, official advisory linked)
 - [ ] Fix (typo, broken link, correction)
 - [ ] Repository improvement
