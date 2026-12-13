@@ -39,6 +39,7 @@ flowchart TB
 
 | File | What it covers |
 |------|----------------|
+| [00-security-and-vulnerabilities.md](00-security-and-vulnerabilities.md) | Community register of public vulnerabilities from 2026 onwards, with fixed versions and safe production patching steps |
 | [01-frontend-languages.md](01-frontend-languages.md) | Languages and frameworks for the presentation layer |
 | [02-backend-languages.md](02-backend-languages.md) | Languages for the API, orchestration and model layers |
 | [03-communication-protocols.md](03-communication-protocols.md) | Protocols to communicate with users, systems and agents: REST, GraphQL, gRPC, WebSockets, SSE, webhooks, queues, MCP, A2A, AG-UI |
