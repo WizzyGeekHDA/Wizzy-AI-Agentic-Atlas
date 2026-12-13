@@ -17,7 +17,7 @@ Thank you for helping build the atlas. Every contribution counts, from fixing a 
 1. Open the folder you want to contribute to on GitHub.
 2. Click **Add file → Create new file**. Name it, for example, `examples/my-topic/README.md` (typing `/` creates folders).
 3. Paste your content (start from a file in [`_templates/`](_templates/)).
-4. Click **Commit changes…** and choose **Create a new branch and start a pull request**.
+4. Click **Commit changes…**, choose **Create a new branch and start a pull request**, and replace GitHub's suggested branch name (`yourname-patch-1`) with a numbered one, such as `0012-add-rag-card` (see [Branch names](#branch-names)).
 5. Fill in the pull request template and submit. A classmate will review it.
 
 ### Option B: with git
@@ -25,14 +25,31 @@ Thank you for helping build the atlas. Every contribution counts, from fixing a 
 ```bash
 git clone https://github.com/WizzyGeekHDA/Wizzy-AI-Agentic-Atlas.git
 cd Wizzy-AI-Agentic-Atlas
-git checkout -b add-rag-card
+git checkout -b 0012-add-rag-card   # 0012 = the issue number
 # add your files
 git add .
 git commit -m "Add contextual RAG architecture card"
-git push -u origin add-rag-card
+git push -u origin 0012-add-rag-card
 ```
 
 Then open a pull request on GitHub.
+
+## Branch names
+
+Every branch starts with a **4-digit number**, then a short description in lowercase words joined by hyphens:
+
+```text
+NNNN-short-description
+0012-add-rag-card
+0027-fix-broken-links-in-06-rag
+```
+
+- **The number is the issue number** you are working on, padded with zeros to 4 digits (issue #12 → `0012`). Issue and pull request numbers come from one shared counter that only goes up, so a higher number always means newer work, and two contributors never pick the same number.
+- **No issue yet?** Open one first (it takes a minute, and it lets others see what you are working on), then use its number.
+- **Keep the description short**: 2 to 5 words, starting with a verb (`add`, `fix`, `update`, `remove`).
+- **Why:** GitHub's branch list sorts names alphabetically, so numbered branches line up from oldest to newest, the same way the topic folders do.
+- **Exceptions:** bots such as Dependabot keep their own branch names (`dependabot/...`), and `main` stays as it is.
+- **After merging**, delete the branch with the button on the pull request page to keep the list short.
 
 ## Where to put things
 

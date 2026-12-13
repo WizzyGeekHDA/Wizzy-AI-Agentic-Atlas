@@ -22,4 +22,5 @@
 - [ ] Synthetic or fictional data only (including screenshots)
 - [ ] No API keys, passwords or tokens
 - [ ] Files are in the right folder and follow the templates
+- [ ] Branch name starts with the issue number (`NNNN-short-description`)
 - [ ] I added myself to CONTRIBUTORS.md (first contribution only)
