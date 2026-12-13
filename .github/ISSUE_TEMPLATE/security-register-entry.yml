@@ -1,0 +1,44 @@
+name: Security register entry
+description: Flag a PUBLIC vulnerability (with a CVE or GHSA ID) for the security register
+title: "[Security] "
+labels: ["security-register"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Only public vulnerabilities go here.** If you found a new problem that is not public or not fixed yet, do NOT open an issue. Report it privately to the project's maintainers instead (see SECURITY.md).
+  - type: input
+    id: id
+    attributes:
+      label: CVE or GHSA ID
+      placeholder: CVE-2026-12345 or GHSA-xxxx-xxxx-xxxx
+    validations:
+      required: true
+  - type: input
+    id: advisory
+    attributes:
+      label: Link to the official advisory
+    validations:
+      required: true
+  - type: input
+    id: component
+    attributes:
+      label: Affected component and language
+      placeholder: e.g. vllm (Python)
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Affected versions and fixed versions
+  - type: textarea
+    id: notes
+    attributes:
+      label: Patching notes or workarounds (optional)
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: This vulnerability is already public and I am not sharing exploit code or details about a real vulnerable system
+          required: true

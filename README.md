@@ -10,7 +10,7 @@ Each folder covers one topic. Folders are numbered: **the higher the number, the
 
 | Folder | Topic | Level | Course module |
 |--------|-------|-------|:---:|
-| [00-technology-benchmark](00-technology-benchmark/) | Languages, protocols (REST, GraphQL, gRPC, MCP, A2A…) and the layers of an AI app | Reference | all |
+| [00-technology-benchmark](00-technology-benchmark/) | Languages, protocols (REST, GraphQL, gRPC, MCP, A2A…), the layers of an AI app, and a security register | Reference | all |
 | [01-ai-fundamentals](01-ai-fundamentals/) | What AI is, the AI design process, the single LLM call | Beginner | 1 |
 | [02-machine-learning](02-machine-learning/) | Classic ML and the ML pipeline | Beginner | 2 |
 | [03-deep-learning](03-deep-learning/) | Neural networks, CNNs, autoencoders, GANs | Beginner → Intermediate | 2 |
@@ -33,6 +33,7 @@ You do **not** need to code. Useful contributions include:
 - **Explainers**: a concept explained in plain language, with a diagram
 - **No-code experiments**: what you tried in ChatGPT, Claude, Cursor, n8n or OpenClaw, with screenshots and lessons learned
 - **Code examples**: small, runnable, well-commented examples in any language
+- **Security register entries**: public vulnerabilities in AI stacks, with fixed versions and patching steps ([page](00-technology-benchmark/00-security-and-vulnerabilities.md))
 - **Benchmark updates**: new technologies, corrected ratings, fresher sources in `00-technology-benchmark`
 - **Reviews**: reading and commenting on other people's pull requests
 
@@ -56,6 +57,7 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) to get started. First time on GitHub? Th
 ├── _templates/                templates for cards and examples
 ├── CONTRIBUTING.md
 ├── CODE_OF_CONDUCT.md
+├── SECURITY.md                how to report security problems
 └── LICENSE                    MIT
 ```
 
